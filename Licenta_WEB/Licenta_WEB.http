@@ -1,0 +1,6 @@
+@Licenta_WEB_HostAddress = http://localhost:5037
+
+GET {{Licenta_WEB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
