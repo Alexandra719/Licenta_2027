@@ -3,6 +3,8 @@ using Licenta_WEB.Data;
 using Licenta_WEB.Features.Destinations.Create;
 using Licenta_WEB.Features.Destinations.GetAll;
 using Licenta_WEB.Features.Destinations.GetById;
+using Licenta_WEB.Features.Destinations.Update;
+using Licenta_WEB.Features.Destinations.Delete;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -19,13 +21,16 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 builder.Services.AddScoped<CreateDestinationHandler>();
 builder.Services.AddScoped<GetAllDestinationsHandler>();
 builder.Services.AddScoped<GetDestinationByIdHandler>();
-
+builder.Services.AddScoped<UpdateDestinationHandler>();
+builder.Services.AddScoped<DeleteDestinationHandler>();
 var app = builder.Build();
 
 // Map endpoints
 app.MapCreateDestinationEndpoint();
 app.MapGetAllDestinationsEndpoint();
 app.MapGetDestinationByIdEndpoint();
+app.MapUpdateDestinationEndpoint();
+app.MapDeleteDestinationEndpoint();
 app.MapGet("/test-db", async (ApplicationDbContext db) =>
 {
     var canConnect = await db.Database.CanConnectAsync();

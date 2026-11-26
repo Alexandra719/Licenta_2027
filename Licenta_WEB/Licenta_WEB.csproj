@@ -24,8 +24,6 @@
       <Folder Include="Features\Categories\GetAll\" />
       <Folder Include="Features\Categories\GetById\" />
       <Folder Include="Features\Categories\Update\" />
-      <Folder Include="Features\Destinations\Delete\" />
-      <Folder Include="Features\Destinations\Update\" />
       <Folder Include="Features\Recommendations\Create\" />
       <Folder Include="Features\Recommendations\Delete\" />
       <Folder Include="Features\Recommendations\GetAll\" />
