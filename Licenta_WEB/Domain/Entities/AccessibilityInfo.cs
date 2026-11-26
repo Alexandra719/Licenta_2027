@@ -11,4 +11,8 @@ public class AccessibilityInfo
     public bool AccessibleRestroom { get; set; }
 
     public string AdditionalDetails { get; set; } = string.Empty;
+
+    public Guid DestinationId { get; set; }
+
+    public Destination Destination { get; set; } = null!;
 }

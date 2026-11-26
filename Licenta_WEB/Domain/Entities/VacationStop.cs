@@ -7,8 +7,8 @@ public class VacationStop
     public int Order { get; set; }
     
     public DateTime VisitDate { get; set; }
-    
-    public string Notes { get; set; }
+
+    public string Notes { get; set; } = string.Empty;
     
     public Guid VacationId { get; set; }
 

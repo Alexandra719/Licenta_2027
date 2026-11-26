@@ -3,6 +3,8 @@ namespace Licenta_WEB.Domain.Entities;
 public class UserPreferences
 {
     public Guid Id { get; set; }
+    
+    public Guid UserId { get; set; }
 
     public List<Guid> PreferredCategories { get; set; } = new();
 
