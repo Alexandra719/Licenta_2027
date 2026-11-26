@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+
+# Rider
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+
+# NuGet
+packages/
+
+# Logs
+*.log
+
+# Configurari locale
+appsettings.Development.json

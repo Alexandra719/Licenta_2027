@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+        <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Domain\Interfaces\" />
+      <Folder Include="Features\Activities\Create\" />
+      <Folder Include="Features\Activities\Delete\" />
+      <Folder Include="Features\Activities\GetAll\" />
+      <Folder Include="Features\Activities\GetById\" />
+      <Folder Include="Features\Activities\Update\" />
+      <Folder Include="Features\Categories\Create\" />
+      <Folder Include="Features\Categories\Delete\" />
+      <Folder Include="Features\Categories\GetAll\" />
+      <Folder Include="Features\Categories\GetById\" />
+      <Folder Include="Features\Categories\Update\" />
+      <Folder Include="Features\Destinations\Delete\" />
+      <Folder Include="Features\Destinations\Update\" />
+      <Folder Include="Features\Recommendations\Create\" />
+      <Folder Include="Features\Recommendations\Delete\" />
+      <Folder Include="Features\Recommendations\GetAll\" />
+      <Folder Include="Features\Recommendations\GetById\" />
+      <Folder Include="Features\Recommendations\Update\" />
+      <Folder Include="Features\Users\Create\" />
+      <Folder Include="Features\Users\Delete\" />
+      <Folder Include="Features\Users\GetAll\" />
+      <Folder Include="Features\Users\GetById\" />
+      <Folder Include="Features\Users\Update\" />
+      <Folder Include="Features\Vacations\Create\" />
+      <Folder Include="Features\Vacations\Delete\" />
+      <Folder Include="Features\Vacations\GetAll\" />
+      <Folder Include="Features\Vacations\GetById\" />
+      <Folder Include="Features\Vacations\Update\" />
+    </ItemGroup>
+
+</Project>
